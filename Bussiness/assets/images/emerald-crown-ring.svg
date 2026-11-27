@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title">
+  <title id="title">Maya emerald crown ring concept</title>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf4e8"/><stop offset=".5" stop-color="#e8d7b8"/><stop offset="1" stop-color="#f8f0e2"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f5712"/><stop offset=".28" stop-color="#f7dc7a"/><stop offset=".58" stop-color="#b77519"/><stop offset="1" stop-color="#fff0a0"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123e31"/><stop offset=".5" stop-color="#4f9a69"/><stop offset="1" stop-color="#153b30"/></linearGradient>
+    <filter id="shadow" x="-.35" y="-.35" width="1.8" height="1.9"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="14"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#silk)"/>
+  <circle cx="130" cy="145" r="235" fill="#fff" opacity=".28"/>
+  <path d="M0 555Q170 490 345 565T600 530V720H0Z" fill="#d1bc93" opacity=".2"/>
+  <g filter="url(#shadow)" transform="rotate(12 300 360)">
+    <ellipse cx="300" cy="420" rx="138" ry="78" fill="none" stroke="url(#gold)" stroke-width="36"/>
+    <ellipse cx="300" cy="420" rx="138" ry="78" fill="none" stroke="#fff1a5" stroke-width="4"/>
+    <path d="M268 350v-38q32-34 64 0v38" fill="url(#gold)" stroke="#9b6418" stroke-width="7"/>
+    <path d="M300 234 358 285l-19 66h-78l-19-66Z" fill="url(#green)" stroke="url(#gold)" stroke-width="9"/>
+    <path d="m300 234 0 117m-58-66h116m-77-51 38 117m-77-66 116 0" fill="none" stroke="#b8dfb2" stroke-opacity=".8" stroke-width="4"/>
+    <g fill="#fff2af" stroke="#a56b17" stroke-width="3"><circle cx="242" cy="285" r="8"/><circle cx="358" cy="285" r="8"/><circle cx="261" cy="351" r="8"/><circle cx="339" cy="351" r="8"/><circle cx="300" cy="234" r="8"/></g>
+  </g>
+  <text x="300" y="650" fill="#75552c" font-family="Georgia,serif" font-size="15" letter-spacing="5" text-anchor="middle">MAYA · EMERALD CROWN</text>
+</svg>

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#300b12">
+  <meta name="description" content="Discover thoughtfully crafted gold jewellery from Maya Jewellers, made to be treasured every day.">
+  <title>Maya Jewellers — Jewellery to Keep Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="supabase-config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement" role="note">
+    <span>Complimentary shipping on eligible orders</span>
+    <span class="announcement-separator" aria-hidden="true"></span>
+    <span>Find a little something to love</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-left">
+      <a class="header-monogram" href="#home" aria-label="MJ logo, Maya Jewellers home">MJ</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#story">About</a>
+      <a href="#collections">Shop</a>
+      <a href="#journal">Journal</a>
+      <a href="orders.html">Orders</a>
+      <a href="policy.html">Policy</a>
+    </nav>
+    <a class="wordmark" href="#home" aria-label="Maya Jewellers home">Maya Jewellers</a>
+    <div class="header-actions">
+      <a class="account-link" href="#newsletter">Join us</a>
+      <button class="bag-button" type="button" aria-label="Shopping bag, 0 items" aria-controls="cart-overlay" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="bag-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="category-bar">
+    <nav class="category-links" aria-label="Browse jewellery categories">
+      <button type="button" data-product-filter="all">All Jewellery</button>
+      <div class="gold-category-control">
+        <button class="gold-category-toggle" id="gold-menu-toggle" type="button" aria-expanded="false" aria-controls="gold-category-menu">Gold <span aria-hidden="true">⌄</span></button>
+        <div class="gold-mega-menu" id="gold-category-menu" hidden>
+          <div class="gold-mega-heading">
+            <p class="eyebrow">Explore the gold edit</p>
+            <h2>Find your <em>favourite.</em></h2>
+          </div>
+          <div class="gold-category-grid">
+            <button type="button" data-product-filter="gold"><img src="assets/images/maya-heritage-necklace-set.webp" alt=""><span>All Gold</span></button>
+            <button type="button" data-product-filter="earrings"><img src="assets/images/gold-twist-hoops.jpg" alt=""><span>Gold Earrings</span></button>
+            <button type="button" data-product-filter="bracelets"><img src="assets/images/gold-link-bracelet.jpg" alt=""><span>Gold Bracelets</span></button>
+            <button type="button" data-product-filter="chains"><img src="assets/images/celestial-chain.svg" alt=""><span>Gold Chains</span></button>
+            <button type="button" data-product-filter="pendants"><img src="assets/images/moonlight-pendant-necklace.jpg" alt=""><span>Gold Pendants</span></button>
+            <button type="button" data-product-filter="rings"><img src="assets/images/gold-halo-ring.jpg" alt=""><span>Gold Rings</span></button>
+            <button type="button" data-product-filter="necklaces"><img src="assets/images/maya-heritage-necklace-set.webp" alt=""><span>Gold Necklace Sets</span></button>
+          </div>
+        </div>
+      </div>
+      <button type="button" data-product-filter="diamond">Diamond</button>
+      <button type="button" data-product-filter="earrings">Earrings</button>
+      <button type="button" data-product-filter="daily">Daily Wear</button>
+      <button type="button" data-product-filter="gemstone">Gemstone</button>
+      <button type="button" data-product-filter="wedding">Wedding</button>
+      <button type="button" data-product-filter="gifting">Gifting</button>
+      <button type="button" data-product-filter="under-50k">Under ₹50K</button>
+      <a href="#trending">More</a>
+    </nav>
+    <form class="site-search" role="search">
+      <label class="sr-only" for="product-search">Search jewellery</label>
+      <input id="product-search" name="q" type="search" placeholder="Search jewellery..." autocomplete="off">
+      <button type="submit" aria-label="Search products">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      </button>
+    </form>
+  </div>
+
+  <main>
+    <section class="hero" id="home" aria-label="Featured jewellery">
+      <div class="hero-visual" aria-roledescription="carousel">
+        <a class="hero-image hero-image-active" href="product.html?product=heritage-set" style="--image: url('assets/images/maya-heritage-necklace-set.webp')" aria-label="Explore the Heritage Necklace Set"></a>
+        <a class="hero-image" href="product.html?product=sunday-hoops" style="--image: url('assets/images/gold-twist-hoops.jpg')" aria-label="Explore the Sunday Hoops" tabindex="-1" aria-hidden="true"></a>
+        <a class="hero-image" href="product.html?product=luna-pendant" style="--image: url('assets/images/moonlight-pendant-necklace.jpg')" aria-label="Explore the Luna Pendant" tabindex="-1" aria-hidden="true"></a>
+        <a class="hero-image" href="product.html?product=golden-hour-bracelet" style="--image: url('assets/images/gold-link-bracelet.jpg')" aria-label="Explore the Golden Hour Bracelet" tabindex="-1" aria-hidden="true"></a>
+        <a class="hero-image" href="product.html?product=rose-pave-bracelet" style="--image: url('assets/images/gold-pave-bracelet.jpg')" aria-label="Explore the Rose Pave Bracelet" tabindex="-1" aria-hidden="true"></a>
+        <div class="hero-copy">
+          <p class="eyebrow">Maya Jewellers · The art of keeping</p>
+          <h1>Little things.<br><em>Lasting</em> feelings.</h1>
+          <p class="hero-description">Jewellery for all the moments that make a life yours.</p>
+          <a class="button button-dark" href="#trending">Discover the collection <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="image-caption" aria-live="polite"><span>01</span> A softer kind of shine</div>
+        <button class="slide-control slide-previous" type="button" aria-label="Previous image">←</button>
+        <button class="slide-control slide-next" type="button" aria-label="Next image">→</button>
+        <div class="hero-stamp" aria-hidden="true"><span>Made to</span><strong>keep</strong><span>close</span></div>
+        <div class="hero-pagination" aria-label="Carousel progress">
+          <span class="slide-current">01</span>
+          <span class="pagination-line"><span></span></span>
+          <span class="slide-total">05</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="market-rates section-wrap" aria-labelledby="market-rates-title">
+      <div class="market-rates-heading">
+        <div>
+          <p class="eyebrow">Precious metals · India</p>
+          <h2 id="market-rates-title">Live gold &amp; <em>silver rates.</em></h2>
+        </div>
+        <p class="market-rate-status" role="status" aria-live="polite">Fetching live rates...</p>
+      </div>
+      <div class="market-rate-grid">
+        <article class="market-rate-card">
+          <span class="market-rate-metal">24K Gold</span>
+          <strong data-live-rate="gold24">--</strong>
+          <small>INR per gram · spot</small>
+        </article>
+        <article class="market-rate-card market-rate-card-featured">
+          <span class="market-rate-metal">916 / 22K Gold</span>
+          <strong data-live-rate="gold22">--</strong>
+          <small>INR per gram · spot reference</small>
+        </article>
+        <article class="market-rate-card">
+          <span class="market-rate-metal">Silver</span>
+          <strong data-live-rate="silver">--</strong>
+          <small>INR per gram · spot</small>
+        </article>
+      </div>
+      <p class="market-rate-disclaimer">24K gold spot rates are from GoldPrice.Earth's India quote. Silver spot rates are converted to INR using the USD/INR value supplied with that quote. These are reference prices, not local retail or IBJA rates. Jewellery prices below are estimates: net gold value + 12% making charge + 18% GST. Diamond, gemstone, and other charges are not included. Final prices are confirmed by Maya Jewellers.</p>
+    </section>
+
+    <section class="trending section-wrap" id="trending" aria-labelledby="trending-title">
+      <div class="trending-heading">
+        <p class="eyebrow">The pieces everyone loves</p>
+        <h2 id="trending-title">Trending <em>now.</em></h2>
+        <p>Meet the Maya Jewellers designs catching every eye.</p>
+      </div>
+      <div class="trending-grid">
+        <a class="trending-card" href="product.html?product=heritage-set">
+          <span class="trending-image"><img src="assets/images/maya-heritage-necklace-set.webp" alt="Traditional gold necklace set with matching earrings"><span>01 · A timeless favourite</span></span>
+          <span class="trending-card-title">The Heritage Necklace Set <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="trending-card" href="product.html?product=sunday-hoops">
+          <span class="trending-image"><img src="assets/images/gold-twist-hoops.jpg" alt="Sculptural gold hoop earrings"><span>02 · Made for every day</span></span>
+          <span class="trending-card-title">The Sunday Hoops <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="trending-card" href="product.html?product=luna-pendant">
+          <span class="trending-image"><img src="assets/images/moonlight-pendant-necklace.jpg" alt="Layered gold necklace with a delicate pendant"><span>03 · A little extra meaning</span></span>
+          <span class="trending-card-title">The Luna Pendant <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="promise-row" aria-label="Our promises">
+      <p>Thoughtful by nature</p><span aria-hidden="true"></span>
+      <p>Made for everyday</p><span aria-hidden="true"></span>
+      <p>Yours for a lifetime</p>
+    </section>
+
+    <section class="collections section-wrap" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Find your forever piece</p>
+          <h2>Made for <em>your</em> kind of beautiful.</h2>
+        </div>
+        <a class="text-link" href="#favorites">Explore all pieces <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card collection-large" href="#favorites" data-product-filter="daily">
+          <img src="assets/images/gold-twist-hoops.jpg" alt="Sculptural gold hoop earrings in warm natural light">
+          <span class="collection-label">01 / The everyday edit</span>
+          <span class="collection-title">Everyday icons <span>↗</span></span>
+        </a>
+        <a class="collection-card" href="#favorites" data-product-filter="gold">
+          <img src="assets/images/moonlight-pendant-necklace.jpg" alt="Layered gold necklace with gemstone and crescent pendants">
+          <span class="collection-label">02 / A little extra</span>
+          <span class="collection-title">The gold edit <span>↗</span></span>
+        </a>
+        <a class="collection-card" href="#favorites" data-product-filter="gifting">
+          <img src="assets/images/gold-halo-ring.jpg" alt="Gold halo ring set with sparkling stones">
+          <span class="collection-label">03 / Made for meaning</span>
+          <span class="collection-title">Gifts to keep <span>↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="new-collection" aria-labelledby="new-collection-title">
+      <div class="new-collection-image">
+        <img src="assets/images/gold-twist-hoops.jpg" alt="Golden heirloom jewellery from the latest Maya Jewellers collection">
+        <span class="collection-image-note">THE NEW HEIRLOOM EDIT · 01</span>
+      </div>
+      <div class="new-collection-copy">
+        <p class="eyebrow">Just arrived · Meet the new collection</p>
+        <h2 id="new-collection-title">The Heirloom<br><em>Collection.</em></h2>
+        <p>Inspired by the pieces passed down and the memories still being made. Discover warm golden details, graceful shapes, and new favourites to make your own.</p>
+        <ul class="collection-details">
+          <li>Made to be worn every day</li>
+          <li>Thoughtful, timeless designs</li>
+          <li>A little something worth keeping</li>
+        </ul>
+        <a class="button button-dark" href="#favorites">Explore the new edit <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="favorites section-wrap" id="favorites">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Necklaces · earrings · bracelets</p>
+          <h2>Gold pieces to <em>keep.</em></h2>
+        </div>
+        <a class="text-link" href="#collections">Shop all jewellery <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-product-id="sunday-hoops" data-categories="gold diamond gemstone earrings daily gifting" data-purity="0.916" data-weight="10" data-min-weight="10" data-max-weight="30">
+          <a class="product-image" href="product.html?product=sunday-hoops">
+            <img src="assets/images/gold-twist-hoops.jpg" alt="Pair of sculptural gold twist hoop earrings">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">BEST LOVED</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=sunday-hoops">The Sunday Hoops</a></h3><p>22K gold · diamond details</p></div><span class="product-price">--</span></div>
+          <label class="product-weight-control" for="weight-sunday-hoops"><span>Net gold weight</span><span class="product-weight-input-wrap"><input id="weight-sunday-hoops" class="product-weight-input" type="number" min="10" max="30" step="1" value="10" inputmode="numeric" aria-label="The Sunday Hoops net gold weight in grams"><span>g</span></span></label>
+          <p class="product-price-note">Choose 10–30 g · estimate excludes diamonds</p>
+          <button class="add-button" type="button" data-product="The Sunday Hoops" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="heritage-set" data-categories="gold earrings necklaces wedding gifting chains" data-purity="0.916" data-weight="10" data-min-weight="10" data-max-weight="25">
+          <a class="product-image" href="product.html?product=heritage-set">
+            <img src="assets/images/maya-heritage-necklace-set.webp" alt="Traditional gold necklace set with matching earrings">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">JUST ARRIVED</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=heritage-set">The Heritage Necklace Set</a></h3><p>916 / 22K gold · necklace and earrings</p></div><span class="product-price">--</span></div>
+          <label class="product-weight-control" for="weight-heritage-set"><span>Net gold weight</span><span class="product-weight-input-wrap"><input id="weight-heritage-set" class="product-weight-input" type="number" min="10" max="25" step="1" value="10" inputmode="numeric" aria-label="The Heritage Necklace Set net gold weight in grams"><span>g</span></span></label>
+          <p class="product-price-note">Choose 10–25 g</p>
+          <button class="add-button" type="button" data-product="The Heritage Necklace Set" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="always-ring" data-categories="gold rings gemstone daily wedding gifting" data-purity="0.916" data-weight="15">
+          <a class="product-image" href="product.html?product=always-ring">
+            <img src="assets/images/gold-halo-ring.jpg" alt="Gold halo ring set with sparkling stones">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">A LITTLE LOVE</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=always-ring">The Always Ring</a></h3><p>916 / 22K gold · halo setting</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 15 g</p>
+          <p class="product-price-note">Live estimate · 12% making + 18% GST</p>
+          <button class="add-button" type="button" data-product="The Always Ring" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="luna-pendant" data-categories="gold chains pendants gemstone gifting wedding" data-purity="0.916" data-weight="25">
+          <a class="product-image" href="product.html?product=luna-pendant">
+            <img src="assets/images/moonlight-pendant-necklace.jpg" alt="Layered gold necklaces with gemstone and crescent pendants">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">NEW NECKLACE</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=luna-pendant">The Luna Pendant</a></h3><p>916 / 22K gold · gemstone details</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 25 g</p>
+          <p class="product-price-note">Live estimate · 12% making + 18% GST</p>
+          <button class="add-button" type="button" data-product="The Luna Pendant" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="golden-hour-bracelet" data-categories="gold bracelets daily gifting" data-purity="0.916" data-weight="30">
+          <a class="product-image" href="product.html?product=golden-hour-bracelet">
+            <img src="assets/images/gold-link-bracelet.jpg" alt="Chunky gold link bracelet styled on an open magazine">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">NEW BRACELET</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=golden-hour-bracelet">The Golden Hour Bracelet</a></h3><p>916 / 22K gold · chunky links</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 30 g</p>
+          <p class="product-price-note">Live estimate · 12% making + 18% GST</p>
+          <button class="add-button" type="button" data-product="The Golden Hour Bracelet" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="rose-pave-bracelet" data-categories="gold bracelets diamond gemstone gifting wedding" data-purity="0.916" data-weight="23">
+          <a class="product-image" href="product.html?product=rose-pave-bracelet">
+            <img src="assets/images/gold-pave-bracelet.jpg" alt="Rose gold pavé bracelet with delicate stones">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">NEW DESIGN</span>
+          </a>
+          <div class="product-info">          <div><h3><a href="product.html?product=rose-pave-bracelet">The Rose Pavé Bracelet</a></h3><p>916 / 22K gold · pavé stones</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 23 g</p>
+          <p class="product-price-note">Live estimate · excludes pavé stone cost</p>
+          <button class="add-button" type="button" data-product="The Rose Pavé Bracelet" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="lotus-jhumkas" data-categories="gold earrings wedding gifting" data-purity="0.916" data-weight="8">
+          <a class="product-image" href="product.html?product=lotus-jhumkas">
+            <img src="assets/images/lotus-jhumkas.svg" alt="Illustrated pair of gold lotus jhumka earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=lotus-jhumkas">The Lotus Jhumkas</a></h3><p>916 / 22K gold · lotus details</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 8 g</p>
+          <p class="product-price-note">Concept · enamel work not included</p>
+          <button class="add-button" type="button" data-product="The Lotus Jhumkas" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="marigold-studs" data-categories="gold earrings daily gifting" data-purity="0.916" data-weight="3">
+          <a class="product-image" href="product.html?product=marigold-studs">
+            <img src="assets/images/marigold-studs.svg" alt="Illustrated pair of gold marigold stud earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=marigold-studs">The Marigold Studs</a></h3><p>916 / 22K gold · floral studs</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 3 g</p>
+          <p class="product-price-note">Concept · live gold estimate</p>
+          <button class="add-button" type="button" data-product="The Marigold Studs" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="celestial-chain" data-categories="gold chains daily gifting" data-purity="0.916" data-weight="10">
+          <a class="product-image" href="product.html?product=celestial-chain">
+            <img src="assets/images/celestial-chain.svg" alt="Illustrated gold chain with an enamel celestial pendant" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=celestial-chain">The Celestial Chain</a></h3><p>916 / 22K gold · moon pendant</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 10 g</p>
+          <p class="product-price-note">Concept · pendant enamel not included</p>
+          <button class="add-button" type="button" data-product="The Celestial Chain" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="promise-band" data-categories="gold rings gemstone daily gifting" data-purity="0.916" data-weight="3">
+          <a class="product-image" href="product.html?product=promise-band">
+            <img src="assets/images/promise-band.svg" alt="Illustrated gold promise band with a pale gemstone" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=promise-band">The Promise Band</a></h3><p>916 / 22K gold · gemstone detail</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 3 g</p>
+          <p class="product-price-note">Concept · gemstone value not included</p>
+          <button class="add-button" type="button" data-product="The Promise Band" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="meenakari-pendant" data-categories="gold chains pendants wedding gifting" data-purity="0.916" data-weight="6">
+          <a class="product-image" href="product.html?product=meenakari-pendant">
+            <img src="assets/images/meenakari-pendant.svg" alt="Illustrated gold pendant with red meenakari enamel" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=meenakari-pendant">The Meenakari Pendant</a></h3><p>916 / 22K gold · red enamel</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 6 g</p>
+          <p class="product-price-note">Concept · enamel work not included</p>
+          <button class="add-button" type="button" data-product="The Meenakari Pendant" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="temple-bangle" data-categories="gold bracelets wedding gifting" data-purity="0.916" data-weight="12">
+          <a class="product-image" href="product.html?product=temple-bangle">
+            <img src="assets/images/temple-bangle.svg" alt="Illustrated pair of gold bangles with temple-inspired motifs" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=temple-bangle">The Temple Bangles</a></h3><p>916 / 22K gold · temple motifs</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 12 g</p>
+          <p class="product-price-note">Concept · live gold estimate</p>
+          <button class="add-button" type="button" data-product="The Temple Bangles" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="ruby-lotus-studs" data-categories="gold earrings gemstone gifting" data-purity="0.916" data-weight="4">
+          <a class="product-image" href="product.html?product=ruby-lotus-studs">
+            <img src="assets/images/ruby-lotus-studs.svg" alt="Illustrated ruby lotus gold stud earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=ruby-lotus-studs">The Ruby Lotus Studs</a></h3><p>916 / 22K gold · ruby detail</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 4 g</p>
+          <p class="product-price-note">Concept · ruby value not included</p>
+          <button class="add-button" type="button" data-product="The Ruby Lotus Studs" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="sapphire-chandbalis" data-categories="gold earrings gemstone wedding gifting" data-purity="0.916" data-weight="7">
+          <a class="product-image" href="product.html?product=sapphire-chandbalis">
+            <img src="assets/images/sapphire-chandbalis.svg" alt="Illustrated sapphire and gold chandbali earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=sapphire-chandbalis">The Sapphire Chandbalis</a></h3><p>916 / 22K gold · blue stone detail</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 7 g</p>
+          <p class="product-price-note">Concept · gemstone value not included</p>
+          <button class="add-button" type="button" data-product="The Sapphire Chandbalis" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="sapphire-solitaire-ring" data-categories="gold rings gemstone daily gifting" data-purity="0.916" data-weight="4">
+          <a class="product-image" href="product.html?product=sapphire-solitaire-ring">
+            <img src="assets/images/sapphire-solitaire-ring.svg" alt="Illustrated sapphire solitaire gold ring" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=sapphire-solitaire-ring">The Sapphire Solitaire</a></h3><p>916 / 22K gold · sapphire detail</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 4 g</p>
+          <p class="product-price-note">Concept · sapphire value not included</p>
+          <button class="add-button" type="button" data-product="The Sapphire Solitaire" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="emerald-crown-ring" data-categories="gold rings gemstone wedding gifting" data-purity="0.916" data-weight="5">
+          <a class="product-image" href="product.html?product=emerald-crown-ring">
+            <img src="assets/images/emerald-crown-ring.svg" alt="Illustrated emerald crown gold ring" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=emerald-crown-ring">The Emerald Crown Ring</a></h3><p>916 / 22K gold · emerald detail</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 5 g</p>
+          <p class="product-price-note">Concept · emerald value not included</p>
+          <button class="add-button" type="button" data-product="The Emerald Crown Ring" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="sunburst-chain" data-categories="gold chains daily gifting" data-purity="0.916" data-weight="8">
+          <a class="product-image" href="product.html?product=sunburst-chain">
+            <img src="assets/images/sunburst-chain.svg" alt="Illustrated sunburst gold chain with enamel pendant" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=sunburst-chain">The Sunburst Chain</a></h3><p>916 / 22K gold · sunburst pendant</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 8 g</p>
+          <p class="product-price-note">Concept · enamel work not included</p>
+          <button class="add-button" type="button" data-product="The Sunburst Chain" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="stardust-chain" data-categories="gold chains daily gifting" data-purity="0.916" data-weight="9">
+          <a class="product-image" href="product.html?product=stardust-chain">
+            <img src="assets/images/stardust-chain.svg" alt="Illustrated gold stardust charm chain" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=stardust-chain">The Stardust Chain</a></h3><p>916 / 22K gold · star charm</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 9 g</p>
+          <p class="product-price-note">Concept · live gold estimate</p>
+          <button class="add-button" type="button" data-product="The Stardust Chain" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="gulmohar-necklace-set" data-categories="gold necklaces wedding gifting" data-purity="0.916" data-weight="18">
+          <a class="product-image" href="product.html?product=gulmohar-necklace-set">
+            <img src="assets/images/gulmohar-necklace-set.svg" alt="Illustrated Gulmohar gold necklace set with matching earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=gulmohar-necklace-set">The Gulmohar Necklace Set</a></h3><p>916 / 22K gold · set with earrings</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 18 g</p>
+          <p class="product-price-note">Concept · enamel work not included</p>
+          <button class="add-button" type="button" data-product="The Gulmohar Necklace Set" disabled>Add to bag <span>+</span></button>
+        </article>
+        <article class="product-card" data-product-id="temple-necklace-set" data-categories="gold necklaces wedding gifting" data-purity="0.916" data-weight="22">
+          <a class="product-image" href="product.html?product=temple-necklace-set">
+            <img src="assets/images/temple-necklace-set.svg" alt="Illustrated temple gold necklace set with matching earrings" loading="lazy">
+            <span class="product-monogram" aria-hidden="true">MJ</span>
+            <span class="product-tag product-tag-light">DESIGN CONCEPT</span>
+          </a>
+          <div class="product-info"><div><h3><a href="product.html?product=temple-necklace-set">The Temple Necklace Set</a></h3><p>916 / 22K gold · set with earrings</p></div><span class="product-price">--</span></div>
+          <p class="product-fixed-weight">Net gold weight: 22 g</p>
+          <p class="product-price-note">Concept · enamel work not included</p>
+          <button class="add-button" type="button" data-product="The Temple Necklace Set" disabled>Add to bag <span>+</span></button>
+        </article>
+      </div>
+      <p class="product-filter-status" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <section class="assurance section-wrap" aria-labelledby="assurance-title">
+      <div class="assurance-intro">
+        <p class="eyebrow">The Maya Jewellers promise</p>
+        <h2 id="assurance-title">Made to be treasured.<br><em>Chosen with confidence.</em></h2>
+        <p>Trust us to be part of your precious moments and share jewellery you will cherish for years to come.</p>
+      </div>
+      <div class="assurance-grid">
+        <article><span class="assurance-icon" aria-hidden="true">✦</span><h3>Thoughtful designs</h3><p>Graceful pieces for meaningful moments and everyday wear.</p></article>
+        <article><span class="assurance-icon" aria-hidden="true">916</span><h3>Gold estimates made clear</h3><p>See net gold weights and live INR estimates before you enquire.</p></article>
+        <article><span class="assurance-icon" aria-hidden="true">₹</span><h3>Transparent pricing</h3><p>Estimates show making charge and GST; stone value is noted separately.</p></article>
+        <article><span class="assurance-icon" aria-hidden="true">24h</span><h3>Personal follow-up</h3><p>Our team will contact you within 24 hours to confirm your request.</p></article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img src="assets/images/gold-layered-necklaces.jpg" alt="Layered gold necklaces worn with a white blouse">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">A little more meaning</p>
+        <h2>Not just for<br><em>special occasions.</em></h2>
+        <p>We believe the pieces you wear every day deserve a little extra thought. Thoughtful details, timeless shapes, and a feeling that stays with you.</p>
+        <a class="button button-outline" href="#journal">Get to know us <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="journal-section section-wrap" id="journal">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Notes from our little world</p>
+          <h2>Stories to <em>keep.</em></h2>
+        </div>
+        <p class="journal-intro">A little inspiration, care, and jewellery talk from Maya Jewellers.</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card">
+          <img src="assets/images/gold-layered-necklaces.jpg" alt="Delicate gold jewellery styled for everyday wear">
+          <div class="journal-card-copy">
+            <p class="journal-meta">STYLE NOTES <span>·</span> 5 MIN READ</p>
+            <h3>Finding the pieces that feel like you</h3>
+            <p>Start with what you love, then build a jewellery collection that feels personal, easy, and entirely your own.</p>
+            <details>
+              <summary>Read the story <span aria-hidden="true">↗</span></summary>
+              <p>Notice what you reach for on ordinary mornings. A favourite chain, a simple ring, or one pair of earrings can become the starting point for a collection that feels like you. Choose pieces that work together, but leave room for the unexpected find that makes you smile.</p>
+            </details>
+          </div>
+        </article>
+        <article class="journal-card">
+          <img src="assets/images/moonlight-pendant-necklace.jpg" alt="Layered gold necklaces and fine jewellery">
+          <div class="journal-card-copy">
+            <p class="journal-meta">THE LITTLE GUIDE <span>·</span> 4 MIN READ</p>
+            <h3>A little guide to layering gold</h3>
+            <p>Different lengths, a favourite pendant, and a lighter touch: the simple recipe for a layered look that feels effortless.</p>
+            <details>
+              <summary>Read the story <span aria-hidden="true">↗</span></summary>
+              <p>Try two or three necklaces in different lengths so each one has a little space to shine. Start with a close-fitting chain, add a mid-length favourite, and let one pendant sit just below. Mixing textures keeps the look interesting without feeling too busy.</p>
+            </details>
+          </div>
+        </article>
+        <article class="journal-card">
+          <img src="assets/images/gold-pave-bracelet.jpg" alt="A collection of gold jewellery ready to be cared for">
+          <div class="journal-card-copy">
+            <p class="journal-meta">MADE TO LAST <span>·</span> 3 MIN READ</p>
+            <h3>Little rituals for jewellery you love</h3>
+            <p>A few thoughtful everyday habits can help the pieces you treasure stay beautiful, wear after wear.</p>
+            <details>
+              <summary>Read the story <span aria-hidden="true">↗</span></summary>
+              <p>Let perfume and moisturiser dry before putting on your jewellery. When you take it off, give each piece its own soft pouch or space in a jewellery box. A gentle wipe with a soft cloth after wearing helps keep away everyday residue and keeps your favourites ready for tomorrow.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feedback-section section-wrap" id="feedback">
+      <p class="eyebrow">We'd love to hear from you</p>
+      <h2>Share your <em>feedback.</em></h2>
+      <p>Tell us about your experience with Maya Jewellers.</p>
+      <p>Your rating and comment are stored by the store. Name and email are optional.</p>
+      <form class="feedback-form">
+        <label for="feedback-rating">Your rating</label>
+        <select id="feedback-rating" name="rating" required>
+          <option value="">Choose a rating</option>
+          <option value="5">5 — Excellent</option>
+          <option value="4">4 — Very good</option>
+          <option value="3">3 — Good</option>
+          <option value="2">2 — Fair</option>
+          <option value="1">1 — Needs improvement</option>
+        </select>
+        <label for="feedback-comment">Your feedback</label>
+        <textarea id="feedback-comment" name="comment" rows="4" maxlength="2000" required placeholder="What would you like us to know?"></textarea>
+        <div class="feedback-contact-fields">
+          <div>
+            <label for="feedback-name">Name (optional)</label>
+            <input id="feedback-name" name="name" type="text" maxlength="120" autocomplete="name">
+          </div>
+          <div>
+            <label for="feedback-email">Email (optional)</label>
+            <input id="feedback-email" name="email" type="email" maxlength="254" autocomplete="email">
+          </div>
+        </div>
+        <button class="button button-dark" type="submit">Send feedback <span aria-hidden="true">↗</span></button>
+        <p class="feedback-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="newsletter section-wrap" id="newsletter">
+      <p class="eyebrow">A note from us to you</p>
+      <h2>Good things, <em>occasionally.</em></h2>
+      <p>New pieces, little stories, and 10% off your first order.</p>
+      <form class="newsletter-form">
+        <label class="sr-only" for="email">Your email address</label>
+        <input id="email" name="email" type="email" placeholder="Your email address" required>
+        <button type="submit" aria-label="Subscribe">Join us <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-message" aria-live="polite"></p>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow">We're here for you</p>
+      <h2>Let's <em>talk.</em></h2>
+      <p>Questions about a piece? Give us a call or send us an email.</p>
+      <a class="contact-phone" href="tel:54678909">54678909</a>
+      <a class="contact-email" href="mailto:supportmj12@gmail.com">supportmj12@gmail.com</a>
+      <address class="contact-address">Kanpur</address>
+      <div class="social-links">
+        <span>Connect with us</span>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </section>
+
+    <section class="journal-strip" aria-label="Maya Jewellers jewellery">
+      <span>Made for your every day</span><span aria-hidden="true"></span><span>Worn close, kept forever</span><span aria-hidden="true"></span><span>Maya Jewellers, with love</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="wordmark" href="#home">Maya Jewellers</a>
+      <p>Jewellery to keep forever.</p>
+    </div>
+    <div class="footer-column">
+      <h2>Useful links</h2>
+      <a href="#collections">Shop jewellery</a>
+      <a href="orders.html">Order requests</a>
+      <a href="policy.html">Delivery &amp; policies</a>
+    </div>
+    <div class="footer-column">
+      <h2>Discover</h2>
+      <a href="#story">Our story</a>
+      <a href="#journal">Journal</a>
+      <a href="#feedback">Share feedback</a>
+    </div>
+    <div class="footer-column footer-contact">
+      <h2>Contact us</h2>
+      <a href="tel:54678909">54678909</a>
+      <a href="mailto:supportmj12@gmail.com">supportmj12@gmail.com</a>
+      <span>Kanpur, India</span>
+    </div>
+    <small>© <span id="current-year"></span> Maya Jewellers</small>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden>
+    <section class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <header class="cart-header">
+        <div>
+          <h2 id="cart-title">Your shopping bag</h2>
+          <p>Beautiful things, picked just for you.</p>
+        </div>
+        <button class="cart-close" type="button" aria-label="Close shopping bag">×</button>
+      </header>
+      <p class="cart-status" aria-live="polite"></p>
+      <div class="cart-items" aria-live="polite"></div>
+      <div class="cart-empty" hidden>
+        <span aria-hidden="true"></span>
+        <p>Your bag is waiting for something lovely.</p>
+        <button class="cart-continue" type="button">Continue shopping</button>
+      </div>
+      <footer class="cart-footer">
+        <p class="cart-shipping-note">Complimentary shipping on eligible orders</p>
+        <div class="cart-subtotal"><span>Subtotal</span><strong>—</strong></div>
+        <p class="cart-checkout-note">Your contact and delivery details will be stored for Maya Jewellers to respond. No online payment is taken.</p>
+        <button class="cart-checkout" type="button">Continue to checkout</button>
+        <form class="order-form" hidden>
+          <label for="order-name">Full name</label>
+          <input id="order-name" name="customer_name" type="text" maxlength="120" autocomplete="name" required>
+          <label for="order-email">Email</label>
+          <input id="order-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+          <label for="order-phone">Phone</label>
+          <input id="order-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" required>
+          <label for="order-address">Delivery address</label>
+          <textarea id="order-address" name="delivery_address" rows="3" maxlength="800" autocomplete="street-address" required></textarea>
+          <button class="cart-checkout" type="submit">Submit order request</button>
+        </form>
+      </footer>
+    </section>
+  </div>
+
+  <div class="chat-widget">
+    <section class="chat-panel" id="chat-panel" aria-labelledby="chat-title" hidden>
+      <header class="chat-header">
+        <img class="chat-avatar" src="assets/images/gold-layered-necklaces.jpg" alt="">
+        <div class="chat-header-copy">
+          <h2 id="chat-title">Maya Jewellers Assistant</h2>
+          <p>Here for your jewellery questions</p>
+        </div>
+        <button class="chat-close" type="button" aria-label="Close chat">×</button>
+      </header>
+      <div class="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="chat-message assistant-message">
+          <p>Hello! I can help with jewellery, our new collection, shipping, care, and contacting us. What would you like to know?</p>
+        </div>
+      </div>
+      <div class="chat-suggestions" aria-label="Suggested questions">
+        <button type="button" data-chat-prompt="How do I care for my jewellery?">Jewellery care</button>
+        <button type="button" data-chat-prompt="Tell me about the new collection">New collection</button>
+        <button type="button" data-chat-prompt="How can I contact you?">Contact</button>
+      </div>
+      <form class="chat-form">
+        <label class="sr-only" for="chat-input">Ask a question</label>
+        <input id="chat-input" name="question" type="text" maxlength="400" placeholder="Type your question..." autocomplete="off" required>
+        <button type="submit" aria-label="Send message">Send</button>
+      </form>
+      <p class="chat-note">FAQ demo · Order confirmations are handled by our team</p>
+    </section>
+    <button class="chat-launcher" type="button" aria-controls="chat-panel" aria-expanded="false">
+      <img class="chat-avatar" src="assets/images/gold-layered-necklaces.jpg" alt="">
+      <span>Ask us</span>
+    </button>
+  </div>
+</body>
+</html>

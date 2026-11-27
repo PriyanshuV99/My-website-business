@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title">
+  <title id="title">Maya celestial gold chain with moon pendant</title>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7efdf"/><stop offset=".48" stop-color="#e7d5b5"/><stop offset="1" stop-color="#fbf4e8"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b5b13"/><stop offset=".28" stop-color="#ffe799"/><stop offset=".55" stop-color="#b9771b"/><stop offset=".78" stop-color="#fff0a2"/><stop offset="1" stop-color="#98600e"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#silk)"/>
+  <circle cx="160" cy="130" r="250" fill="url(#glow)"/>
+  <path d="M0 570Q180 495 350 555T600 525V720H0Z" fill="#d1bb90" opacity=".2"/>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round">
+    <path d="M70 115C113 225 174 320 300 425C426 320 487 225 530 115" stroke-width="10"/>
+    <path d="M70 115C113 225 174 320 300 425C426 320 487 225 530 115" stroke="#fff1b0" stroke-opacity=".65" stroke-width="2" stroke-dasharray="2 12"/>
+  </g>
+  <g filter="url(#shadow)" stroke="url(#gold)" stroke-width="8">
+    <path d="M278 417v33c-22 12-36 35-36 61 0 37 26 67 58 67s58-30 58-67c0-26-14-49-36-61v-33Z" fill="url(#gold)"/>
+    <path d="M300 468c-18 17-28 35-27 55 1 17 10 30 27 40 17-10 26-23 27-40 1-20-9-38-27-55Z" fill="#a94332" stroke="#ffe49a" stroke-width="5"/>
+    <path d="M300 479c-8 13-11 28-8 43 2 11 5 18 8 24 3-6 6-13 8-24 3-15 0-30-8-43Z" fill="#f6d46f" stroke-width="3"/>
+    <circle cx="300" cy="450" r="11" fill="#fff0a0" stroke-width="4"/>
+  </g>
+  <g fill="#fff0a0"><circle cx="102" cy="195" r="7"/><circle cx="147" cy="278" r="6"/><circle cx="201" cy="351" r="5"/><circle cx="498" cy="195" r="7"/><circle cx="453" cy="278" r="6"/><circle cx="399" cy="351" r="5"/></g>
+  <text x="300" y="650" fill="#75552c" font-family="Georgia,serif" font-size="15" letter-spacing="5" text-anchor="middle">MAYA · CELESTIAL EDIT</text>
+</svg>

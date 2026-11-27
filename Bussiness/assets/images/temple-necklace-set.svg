@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title">
+  <title id="title">Maya temple necklace set concept with matching earrings</title>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9f0df"/><stop offset=".5" stop-color="#e4cfaa"/><stop offset="1" stop-color="#faf4e8"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#89520f"/><stop offset=".3" stop-color="#f2d16d"/><stop offset=".57" stop-color="#ae6e15"/><stop offset="1" stop-color="#fff0a0"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.7" height="1.8"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="11"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#silk)"/>
+  <circle cx="150" cy="128" r="235" fill="#fff" opacity=".28"/>
+  <path d="M0 570Q185 500 345 572T600 530V720H0Z" fill="#d1bb91" opacity=".22"/>
+  <path d="M80 105C121 255 191 362 300 435 409 362 479 255 520 105" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M102 199C145 314 216 382 300 427 384 382 455 314 498 199" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <g filter="url(#shadow)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round">
+    <path d="M300 360c-48 18-70 57-63 106 6 39 30 72 63 91 33-19 57-52 63-91 7-49-15-88-63-106Z" fill="url(#gold)"/>
+    <path d="M300 384c-28 17-41 42-37 73 4 31 16 53 37 71 21-18 33-40 37-71 4-31-9-56-37-73Z" fill="#a13d31" stroke="#fff0a0" stroke-width="5"/>
+    <path d="M300 401c-15 16-22 33-20 53 2 22 9 39 20 53 11-14 18-31 20-53 2-20-5-37-20-53Z" fill="#f2d271" stroke="#fff0a0" stroke-width="4"/>
+    <g fill="#f5d978" stroke-width="4">
+      <path d="M175 278q20-27 40 0v35q-20 21-40 0Zm210 0q20-27 40 0v35q-20 21-40 0Z"/>
+      <path d="M163 315h64m210 0h-64" fill="none"/>
+      <circle cx="195" cy="324" r="8"/><circle cx="405" cy="324" r="8"/>
+    </g>
+    <g fill="#fff0a0" stroke-width="2"><circle cx="300" cy="461" r="8"/><circle cx="269" cy="489" r="7"/><circle cx="331" cy="489" r="7"/><circle cx="284" cy="530" r="6"/><circle cx="316" cy="530" r="6"/></g>
+  </g>
+  <text x="300" y="650" fill="#75552c" font-family="Georgia,serif" font-size="15" letter-spacing="5" text-anchor="middle">MAYA · TEMPLE HEIRLOOM</text>
+</svg>

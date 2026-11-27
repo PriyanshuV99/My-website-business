@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title">
+  <title id="title">Maya meenakari gold pendant with red enamel</title>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9f1e2"/><stop offset=".5" stop-color="#e5d1ad"/><stop offset="1" stop-color="#faf4e9"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8e5814"/><stop offset=".28" stop-color="#f7dc7d"/><stop offset=".55" stop-color="#b77519"/><stop offset=".8" stop-color="#fff0a0"/><stop offset="1" stop-color="#95600f"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#silk)"/>
+  <circle cx="128" cy="138" r="245" fill="url(#glow)"/>
+  <path d="M0 560Q180 500 360 570T600 530V720H0Z" fill="#d5bf95" opacity=".2"/>
+  <path d="M75 100C130 235 198 317 300 397 402 317 470 235 525 100" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M75 100C130 235 198 317 300 397 402 317 470 235 525 100" fill="none" stroke="#fff4bd" stroke-width="2" stroke-dasharray="2 12"/>
+  <g filter="url(#shadow)">
+    <circle cx="300" cy="400" r="28" fill="url(#gold)" stroke="#9b6418" stroke-width="6"/>
+    <path d="M300 426c-48 18-68 61-61 111 7 55 29 90 61 111 32-21 54-56 61-111 7-50-13-93-61-111Z" fill="url(#gold)" stroke="#9b6418" stroke-width="9"/>
+    <path d="M300 451c-31 16-43 45-38 79 4 34 17 61 38 82 21-21 34-48 38-82 5-34-7-63-38-79Z" fill="#a63f34" stroke="#ffe8a0" stroke-width="7"/>
+    <path d="M300 467c-13 15-20 35-17 57 2 22 9 40 17 54 8-14 15-32 17-54 3-22-4-42-17-57Z" fill="#f3d16b" stroke="#fff0aa" stroke-width="4"/>
+    <path d="M247 482h-24m26 38h-26m28 39h-24m23 38h-18m106-115h24m-26 38h26m-28 39h24m-23 38h18" stroke="#fff1b0" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="300" cy="649" r="9" fill="#fff0a0"/>
+  </g>
+  <text x="300" y="690" fill="#75552c" font-family="Georgia,serif" font-size="14" letter-spacing="5" text-anchor="middle">MAYA · MEENAKARI EDIT</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title">
+  <title id="title">Maya sunburst gold chain concept</title>
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9f2e4"/><stop offset=".5" stop-color="#e7d4b1"/><stop offset="1" stop-color="#fcf6ec"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f5813"/><stop offset=".3" stop-color="#f7db77"/><stop offset=".58" stop-color="#b7771a"/><stop offset="1" stop-color="#fff0a0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.7" height="1.8"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="600" height="720" fill="url(#silk)"/>
+  <circle cx="138" cy="135" r="238" fill="url(#glow)"/>
+  <path d="M0 560Q180 492 350 560T600 530V720H0Z" fill="#d6c197" opacity=".2"/>
+  <path d="M62 105C112 242 188 343 300 424 412 343 488 242 538 105" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62 105C112 242 188 343 300 424 412 343 488 242 538 105" fill="none" stroke="#fff2b2" stroke-width="2" stroke-dasharray="2 12"/>
+  <g filter="url(#shadow)" transform="translate(300 455)" stroke="url(#gold)" stroke-width="7">
+    <g fill="url(#gold)">
+      <path d="M0-110v31M0 79v31M-110 0h31M79 0h31M-78-78l22 22m112 112 22 22M78-78 56-56M-56 56l-22 22" fill="none" stroke-width="11"/>
+      <circle r="73"/><circle r="56" fill="#f1d276" stroke-width="4"/>
+      <path d="M0-42c-34 24-43 59 0 88 43-29 34-64 0-88Z" fill="#a95032" stroke="#fff0a1" stroke-width="5"/>
+      <circle r="15" fill="#fff0a1" stroke-width="4"/>
+    </g>
+    <g fill="#fff3b6" stroke-width="2"><circle cy="-73" r="6"/><circle cx="73" r="6"/><circle cy="73" r="6"/><circle cx="-73" r="6"/></g>
+  </g>
+  <text x="300" y="650" fill="#75552c" font-family="Georgia,serif" font-size="15" letter-spacing="5" text-anchor="middle">MAYA · SUNBURST CHAIN</text>
+</svg>
